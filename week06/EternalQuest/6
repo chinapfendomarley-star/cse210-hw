@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "Score": 0,
+  "Goals": [
+    {
+      "goalType": "eternal",
+      "IsComplete": false,
+      "Status": "[ ]",
+      "Name": "Read or study the scriptures",
+      "Points": 25
+    },
+    {
+      "goalType": "checklist",
+      "TargetCount": 7,
+      "Bonus": 100,
+      "CompletedCount": 0,
+      "Name": "Study the scriptures 7 days",
+      "Points": 20
+    },
+    {
+      "goalType": "progress",
+      "TargetCount": 5,
+      "Bonus": 75,
+      "ProgressCount": 0,
+      "Name": "Memorize 5 verses",
+      "Points": 15
+    },
+    {
+      "goalType": "simple",
+      "Completed": false,
+      "Name": "Finish this week\u0027s Come, Follow Me study",
+      "Points": 150
+    },
+    {
+      "goalType": "simple",
+      "Completed": false,
+      "Name": "Sudy the Book of Mormon",
+      "Points": 100
+    }
+  ]
+}

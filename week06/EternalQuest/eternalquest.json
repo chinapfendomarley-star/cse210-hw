@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Score": 0,
+  "Goals": [
+    {
+      "goalType": "simple",
+      "Completed": false,
+      "Name": "read 2 chapters",
+      "Points": 20
+    }
+  ]
+}
